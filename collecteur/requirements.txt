@@ -1,0 +1,7 @@
+aiohttp>=3.8.0
+aiofiles>=0.8.0
+lxml>=4.9.0
+fake-useragent>=1.1.0
+backoff>=2.2.0
+uvloop>=0.17.0
+curl-cffi>=0.5.0
